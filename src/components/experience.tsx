@@ -22,7 +22,7 @@ const experiences = [
     company: "Teamlify",
     position: "Senior Flutter Developer",
     period: "Aug 2024 - Present · 1 yr 4 mos",
-    location: "Londra, Birleşik Krallık · Remote",
+    location: "London Area, United Kingdom · Remote",
     description: [
       "Developing cross-platform mobile applications using Flutter",
       "Building scalable and performant mobile solutions",

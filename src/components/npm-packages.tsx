@@ -42,13 +42,13 @@ const packages = [
 
 export function NpmPackages() {
   return (
-    <section id="npm-packages" className="py-20 bg-gray-50 dark:bg-gray-900/50">
+    <section id="npm-packages" className="py-20 bg-gray-50 dark:bg-black">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="max-w-7xl mx-auto">
           {/* Section Title */}
           <div className="text-center mb-12">
             <div className="flex items-center justify-center gap-3 mb-4">
-              <h2 className="text-4xl font-bold">My</h2>
+              <h2 className="text-4xl font-bold text-gray-900 dark:text-white">My</h2>
               <div className="flex items-center justify-center w-20 h-20 bg-white dark:bg-gray-800 rounded-lg p-2">
                 <svg viewBox="0 0 780 250" className="w-full h-full">
                   <path
@@ -57,7 +57,7 @@ export function NpmPackages() {
                   />
                 </svg>
               </div>
-              <h2 className="text-4xl font-bold">Packages</h2>
+              <h2 className="text-4xl font-bold text-gray-900 dark:text-white">Packages</h2>
             </div>
             <div className="w-20 h-1 bg-gradient-to-r from-red-600 to-pink-600 mx-auto mb-4" />
             <p className="text-gray-600 dark:text-gray-400 max-w-2xl mx-auto">
@@ -70,7 +70,7 @@ export function NpmPackages() {
             {packages.map((pkg, index) => (
               <Card 
                 key={index} 
-                className="group overflow-hidden hover:shadow-2xl transition-all duration-300 hover:-translate-y-2"
+                className="group overflow-hidden hover:shadow-2xl transition-all duration-300 hover:-translate-y-2 bg-white dark:bg-gray-900 border-gray-200 dark:border-gray-800"
               >
                 {/* Package Header with Image */}
                 <div className={`relative h-64 ${pkg.bgColor} flex items-center justify-center overflow-hidden`}>
@@ -92,7 +92,7 @@ export function NpmPackages() {
                 </div>
 
                 <CardHeader>
-                  <CardTitle className="text-xl group-hover:text-blue-600 dark:group-hover:text-blue-400 transition-colors flex items-center gap-2">
+                  <CardTitle className="text-xl text-gray-900 dark:text-white group-hover:text-blue-600 dark:group-hover:text-blue-400 transition-colors flex items-center gap-2">
                     <code className="bg-gray-100 dark:bg-gray-800 px-2 py-1 rounded text-sm font-mono">
                       {pkg.name}
                     </code>

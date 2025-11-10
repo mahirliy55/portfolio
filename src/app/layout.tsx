@@ -11,6 +11,17 @@ const inter = Inter({
 export const metadata: Metadata = {
   title: "Yusif Jabrayilov - Software Engineer",
   description: "Portfolio of Yusif Jabrayilov - Full Stack Developer & Software Engineer",
+  icons: {
+    icon: [
+      { url: '/avatar.jpg' },
+      { url: '/avatar.jpg', sizes: '32x32', type: 'image/jpeg' },
+      { url: '/avatar.jpg', sizes: '16x16', type: 'image/jpeg' },
+    ],
+    apple: [
+      { url: '/avatar.jpg' },
+      { url: '/avatar.jpg', sizes: '180x180', type: 'image/jpeg' },
+    ],
+  },
 };
 
 export default function RootLayout({

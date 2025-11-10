@@ -2,6 +2,7 @@
 
 import { useState, useEffect } from "react";
 import Link from "next/link";
+import Image from "next/image";
 import { ThemeToggle } from "./theme-toggle";
 import { Button } from "@/components/ui/button";
 import { Menu, X } from "lucide-react";
@@ -38,8 +39,14 @@ export function Navbar() {
     >
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-16">
-          <Link href="/" className="text-2xl font-bold bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">
-            YJ
+          <Link href="/" className="flex items-center">
+            <Image 
+              src="/avatar.jpg" 
+              alt="Yusif Jabrayilov" 
+              width={40} 
+              height={40} 
+              className="rounded-full w-10 h-10 object-cover"
+            />
           </Link>
 
           {/* Desktop Menu */}

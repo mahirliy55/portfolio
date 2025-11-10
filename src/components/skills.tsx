@@ -40,12 +40,12 @@ const skillCategories = [
 
 export function Skills() {
   return (
-    <section id="skills" className="py-20">
+    <section id="skills" className="py-20 bg-white dark:bg-black">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="max-w-6xl mx-auto">
           {/* Section Title */}
           <div className="text-center mb-12">
-            <h2 className="text-4xl font-bold mb-4">Skills & Technologies</h2>
+            <h2 className="text-4xl font-bold mb-4 text-gray-900 dark:text-white">Skills & Technologies</h2>
             <div className="w-20 h-1 bg-gradient-to-r from-blue-600 to-purple-600 mx-auto mb-4" />
             <p className="text-gray-600 dark:text-gray-400 max-w-2xl mx-auto">
               A comprehensive toolkit for building modern, scalable applications
@@ -55,10 +55,10 @@ export function Skills() {
           {/* Skills Grid */}
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
             {skillCategories.map((category, index) => (
-              <Card key={index} className="group hover:shadow-2xl transition-all duration-300 hover:-translate-y-1 overflow-hidden">
+              <Card key={index} className="group hover:shadow-2xl transition-all duration-300 hover:-translate-y-1 overflow-hidden bg-white dark:bg-gray-900 border-gray-200 dark:border-gray-800">
                 <div className={`h-2 bg-gradient-to-r ${category.color}`} />
                 <CardContent className="p-6">
-                  <h3 className="text-2xl font-semibold mb-6 flex items-center">
+                  <h3 className="text-2xl font-semibold mb-6 flex items-center text-gray-900 dark:text-white">
                     <span className={`w-1 h-6 bg-gradient-to-b ${category.color} mr-3 rounded-full`} />
                     {category.title}
                   </h3>
