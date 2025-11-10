@@ -67,7 +67,7 @@ export function Experience() {
           {/* Section Title */}
           <div className="text-center mb-12">
             <h2 className="text-4xl font-bold mb-4">Work Experience</h2>
-            <div className="w-20 h-1 bg-gradient-to-r from-blue-600 to-purple-600 mx-auto mb-4" />
+            <div className="w-20 h-1 bg-blue-600 mx-auto mb-4" />
             <p className="text-gray-600 dark:text-gray-400">
               My professional journey in software development
             </p>
@@ -76,7 +76,7 @@ export function Experience() {
           {/* Timeline */}
           <div className="relative">
             {/* Timeline Line */}
-            <div className="absolute left-8 top-0 bottom-0 w-0.5 bg-gradient-to-b from-blue-500 to-purple-500 hidden md:block" />
+            <div className="absolute left-8 top-0 bottom-0 w-0.5 bg-blue-500 hidden md:block" />
 
             {/* Experience Cards */}
             <div className="space-y-8">

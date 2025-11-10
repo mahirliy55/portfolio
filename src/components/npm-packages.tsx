@@ -1,6 +1,12 @@
 "use client";
 
-import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
+import {
+  Card,
+  CardContent,
+  CardDescription,
+  CardHeader,
+  CardTitle,
+} from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { ExternalLink, Download, Package } from "lucide-react";
@@ -10,8 +16,9 @@ import Image from "next/image";
 const packages = [
   {
     name: "stellar-id",
-    emoji: "⭐️",
-    description: "A TypeScript library for generating unique, deterministic, star-themed identifiers using real astronomical data. Stellar ID combines cryptography with the beauty of astronomy—every ID includes a real star name, scientific data, and a hash. Perfect for memorable project IDs, user sessions, and more.",
+    emoji: "",
+    description:
+      "A TypeScript library for generating unique, deterministic, star-themed identifiers using real astronomical data. Stellar ID combines cryptography with the beauty of astronomy—every ID includes a real star name, scientific data, and a hash. Perfect for memorable project IDs, user sessions, and more.",
     npmLink: "https://www.npmjs.com/package/stellar-id",
     image: "/stellar.png",
     featured: true,
@@ -20,8 +27,9 @@ const packages = [
   },
   {
     name: "keyboard-heatmap",
-    emoji: "🎹",
-    description: "A beautiful, lightweight TypeScript package for tracking keyboard usage and generating stunning heatmap visualizations",
+    emoji: "",
+    description:
+      "A beautiful, lightweight TypeScript package for tracking keyboard usage and generating stunning heatmap visualizations",
     npmLink: "https://www.npmjs.com/package/keyboard-heatmap",
     image: "/keyboard.png",
     featured: true,
@@ -30,8 +38,9 @@ const packages = [
   },
   {
     name: "typerly",
-    emoji: "⌨️",
-    description: "A modern, zero-dependency React component for creating smooth and elegant typewriter animations. Built entirely with TypeScript, it provides full type safety and a minimal API that makes it effortless to integrate into any React project.",
+    emoji: "",
+    description:
+      "A modern, zero-dependency React component for creating smooth and elegant typewriter animations. Built entirely with TypeScript, it provides full type safety and a minimal API that makes it effortless to integrate into any React project.",
     npmLink: "https://www.npmjs.com/package/typerly",
     image: "/typerly.png",
     featured: false,
@@ -48,7 +57,9 @@ export function NpmPackages() {
           {/* Section Title */}
           <div className="text-center mb-12">
             <div className="flex items-center justify-center gap-3 mb-4">
-              <h2 className="text-4xl font-bold text-gray-900 dark:text-white">My</h2>
+              <h2 className="text-4xl font-bold text-gray-900 dark:text-white">
+                My
+              </h2>
               <div className="flex items-center justify-center w-20 h-20 bg-white dark:bg-gray-800 rounded-lg p-2">
                 <svg viewBox="0 0 780 250" className="w-full h-full">
                   <path
@@ -57,23 +68,28 @@ export function NpmPackages() {
                   />
                 </svg>
               </div>
-              <h2 className="text-4xl font-bold text-gray-900 dark:text-white">Packages</h2>
+              <h2 className="text-4xl font-bold text-gray-900 dark:text-white">
+                Packages
+              </h2>
             </div>
-            <div className="w-20 h-1 bg-gradient-to-r from-red-600 to-pink-600 mx-auto mb-4" />
+            <div className="w-20 h-1 bg-red-600 mx-auto mb-4" />
             <p className="text-gray-600 dark:text-gray-400 max-w-2xl mx-auto">
-              Open-source TypeScript packages published on NPM. Built with modern best practices and full type safety.
+              Open-source TypeScript packages published on NPM. Built with
+              modern best practices and full type safety.
             </p>
           </div>
 
           {/* Packages Grid */}
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {packages.map((pkg, index) => (
-              <Card 
-                key={index} 
+              <Card
+                key={index}
                 className="group overflow-hidden hover:shadow-2xl transition-all duration-300 hover:-translate-y-2 bg-white dark:bg-gray-900 border-gray-200 dark:border-gray-800"
               >
                 {/* Package Header with Image */}
-                <div className={`relative h-64 ${pkg.bgColor} flex items-center justify-center overflow-hidden`}>
+                <div
+                  className={`relative h-64 ${pkg.bgColor} flex items-center justify-center overflow-hidden`}
+                >
                   {pkg.featured && (
                     <Badge className="absolute top-4 right-4 bg-blue-600 text-white z-20">
                       Featured
@@ -116,13 +132,21 @@ export function NpmPackages() {
                   {/* Action Buttons */}
                   <div className="flex gap-2">
                     <Button size="sm" asChild className="flex-1">
-                      <Link href={pkg.npmLink} target="_blank" rel="noopener noreferrer">
+                      <Link
+                        href={pkg.npmLink}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                      >
                         <Download className="h-4 w-4 mr-2" />
                         NPM
                       </Link>
                     </Button>
                     <Button size="sm" variant="outline" asChild>
-                      <Link href={pkg.npmLink} target="_blank" rel="noopener noreferrer">
+                      <Link
+                        href={pkg.npmLink}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                      >
                         <ExternalLink className="h-4 w-4" />
                       </Link>
                     </Button>
@@ -141,7 +165,7 @@ export function NpmPackages() {
 
           {/* Stats or CTA */}
           <div className="mt-12 text-center">
-            <Card className="max-w-2xl mx-auto bg-gradient-to-r from-red-50 to-pink-50 dark:from-red-950/20 dark:to-pink-950/20 border-red-200 dark:border-red-900">
+            <Card className="max-w-2xl mx-auto bg-red-50 dark:bg-red-950/20 border-red-200 dark:border-red-900">
               <CardContent className="p-6">
                 <div className="flex items-center justify-center gap-4 mb-4">
                   <Package className="h-8 w-8 text-red-600 dark:text-red-400" />
@@ -155,11 +179,15 @@ export function NpmPackages() {
                   </div>
                 </div>
                 <p className="text-sm text-gray-600 dark:text-gray-400 mb-4">
-                  All packages are open-source, well-documented, and actively maintained. 
-                  Feel free to use them in your projects!
+                  All packages are open-source, well-documented, and actively
+                  maintained. Feel free to use them in your projects!
                 </p>
                 <Button size="lg" variant="outline" asChild>
-                  <Link href="https://www.npmjs.com/~yusif" target="_blank" rel="noopener noreferrer">
+                  <Link
+                    href="https://www.npmjs.com/~yusif"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
                     <ExternalLink className="h-5 w-5 mr-2" />
                     View All on NPM
                   </Link>
@@ -172,4 +200,3 @@ export function NpmPackages() {
     </section>
   );
 }
-

@@ -60,7 +60,7 @@ export function Contact() {
           {/* Section Title */}
           <div className="text-center mb-12">
             <h2 className="text-4xl font-bold mb-4">Get In Touch</h2>
-            <div className="w-20 h-1 bg-gradient-to-r from-blue-600 to-purple-600 mx-auto mb-4" />
+            <div className="w-20 h-1 bg-blue-600 mx-auto mb-4" />
             <p className="text-gray-600 dark:text-gray-400 max-w-2xl mx-auto">
               Have a question or want to work together? Feel free to reach out!
             </p>
@@ -88,7 +88,7 @@ export function Contact() {
                           rel="noopener noreferrer"
                           className="flex items-center space-x-4 group"
                         >
-                          <div className="flex-shrink-0 w-12 h-12 bg-gradient-to-br from-blue-500 to-purple-600 rounded-lg flex items-center justify-center group-hover:scale-110 transition-transform">
+                          <div className="flex-shrink-0 w-12 h-12 bg-blue-600 rounded-lg flex items-center justify-center group-hover:scale-110 transition-transform">
                             <Icon className="h-6 w-6 text-white" />
                           </div>
                           <div className="flex-1">
@@ -105,7 +105,7 @@ export function Contact() {
               </div>
 
               {/* Map or Additional Info */}
-              <Card className="bg-gradient-to-br from-blue-50 to-purple-50 dark:from-blue-950/20 dark:to-purple-950/20 border-none">
+              <Card className="bg-blue-50 dark:bg-blue-950/20 border-none">
                 <CardContent className="p-6">
                   <div className="flex items-start space-x-3">
                     <MapPin className="h-5 w-5 text-blue-600 dark:text-blue-400 mt-1" />

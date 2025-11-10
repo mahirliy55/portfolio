@@ -34,7 +34,7 @@ export function About() {
           {/* Section Title */}
           <div className="text-center mb-12">
             <h2 className="text-4xl font-bold mb-4">About Me</h2>
-            <div className="w-20 h-1 bg-gradient-to-r from-blue-600 to-purple-600 mx-auto" />
+            <div className="w-20 h-1 bg-blue-600 mx-auto" />
           </div>
 
           {/* About Content */}
@@ -62,11 +62,11 @@ export function About() {
               {highlights.map((highlight, index) => {
                 const Icon = highlight.icon;
                 return (
-                  <Card key={index} className="group hover:shadow-xl transition-all duration-300 hover:-translate-y-1">
+                    <Card key={index} className="group hover:shadow-xl transition-all duration-300 hover:-translate-y-1">
                     <CardContent className="p-6">
                       <div className="flex items-start space-x-4">
                         <div className="flex-shrink-0">
-                          <div className="p-3 bg-gradient-to-br from-blue-500 to-purple-600 rounded-lg group-hover:scale-110 transition-transform">
+                          <div className="p-3 bg-blue-600 rounded-lg group-hover:scale-110 transition-transform">
                             <Icon className="h-6 w-6 text-white" />
                           </div>
                         </div>

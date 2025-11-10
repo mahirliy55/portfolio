@@ -24,10 +24,8 @@ export function Hero() {
           </div>
 
           {/* Name */}
-          <h1 className="text-5xl sm:text-6xl md:text-7xl lg:text-8xl font-bold animate-fade-in-up animation-delay-200">
-            <span className="bg-gradient-to-r from-blue-600 via-purple-600 to-pink-600 bg-clip-text text-transparent">
-              Yusif Jabrayilov
-            </span>
+          <h1 className="text-5xl sm:text-6xl md:text-7xl lg:text-8xl font-bold animate-fade-in-up animation-delay-200 text-gray-900 dark:text-white">
+            Yusif Jabrayilov
           </h1>
 
           {/* Title */}

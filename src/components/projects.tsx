@@ -71,7 +71,7 @@ export function Projects() {
           {/* Section Title */}
           <div className="text-center mb-12">
             <h2 className="text-4xl font-bold mb-4">Projects</h2>
-            <div className="w-20 h-1 bg-gradient-to-r from-blue-600 to-purple-600 mx-auto mb-4" />
+            <div className="w-20 h-1 bg-blue-600 mx-auto mb-4" />
             <p className="text-gray-600 dark:text-gray-400 max-w-2xl mx-auto">
               A selection of my recent work. Each project is crafted with attention to detail and best practices.
             </p>
@@ -88,7 +88,7 @@ export function Projects() {
                     style={{ backgroundImage: `url(${project.image})` }}
                   />
                   {project.featured && (
-                    <Badge className="absolute top-4 right-4 bg-gradient-to-r from-blue-600 to-purple-600">
+                    <Badge className="absolute top-4 right-4 bg-blue-600">
                       Featured
                     </Badge>
                   )}
