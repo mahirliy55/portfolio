@@ -39,3 +39,8 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# SEO documentation files
+SEO_GUIDE.md
+SEO_CHECKLIST.md
+SEO_SUMMARY.md

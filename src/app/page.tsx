@@ -9,9 +9,9 @@ import { Footer } from "@/components/footer";
 
 export default function Home() {
   return (
-    <div className="min-h-screen bg-white dark:bg-gray-950">
+    <>
       <Navbar />
-      <main>
+      <main className="min-h-screen bg-white dark:bg-gray-950">
         <Hero />
         <About />
         <Skills />
@@ -20,6 +20,6 @@ export default function Home() {
         <Contact />
       </main>
       <Footer />
-    </div>
+    </>
   );
 }
